@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шинэ жил 2027</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="tenger"></canvas>
+
+
+<nav>
+  <button class="tab idevhtei" data-t="nuur">🏠 Нүүр</button>
+  <button class="tab" data-t="test">🧠 Тест</button>
+  <button class="tab" data-t="togloom">🎮 Тоглоом</button>
+  <button class="tab" data-t="beleg">🎁 Бэлэг</button>
+  <button id="hugjim">🔇 Хөгжим</button>
+</nav>
+<main>
+<section id="nuur">
+  <h1>Шинэ жил 2027 🎄</h1>
+
+  <div class="toollur">
+    <div class="too"><b id="udur">0</b><span>өдөр</span></div>
+    <div class="too"><b id="tsag">0</b><span>цаг</span></div>
+    <div class="too"><b id="minut">0</b><span>минут</span></div>
+    <div class="too"><b id="sekund">0</b><span>секунд</span></div>
+  </div>
+
+  <div class="mur"><div id="yavts"></div></div>
+  <p id="huvi"></p>
+
+  <input id="ner" placeholder="Нэрээ бичээрэй" maxlength="30">
+  <button id="tovch">🎆 Салют буудуулах</button>
+  <p id="mendchilgee"></p>
+</section>
+
+<section id="test" hidden>
+  <h2>Шинэ жилийн тест</h2>
+  <p id="dugaar"></p>
+  <p id="asuult"></p>
+  <div id="hariultuud"></div>
+  <p id="dun"></p>
+</section>
+
+<section id="togloom" hidden>
+  <h2>Бэлэг баригч</h2>
+  <p>Оноо: <b id="onoo">0</b> · Хугацаа: <b id="hugatsaa">30</b> · Дээд: <b id="deed">0</b></p>
+  <canvas id="talbar" width="480" height="360"></canvas>
+  <p class="jijig">Хулгана, хуруу эсвэл ← → товчоор хөдөлгөнө. 🎁 = +1, 💣 = −3</p>
+  <button class="tom" id="ehleh">▶ Эхлэх</button>
+  <h2>🏆 Шилдэг 5</h2>
+  <ol id="shildeg" style="list-style-position: inside"></ol>
+</section>
+
+<section id="beleg" hidden>
+  <h2>Нууц бэлэг</h2>
+  <p>Хайрцгийг дарж 2027 оны төлгөө үзээрэй</p>
+  <button id="hairtsag">🎁</button>
+  <p id="tulug"></p>
+</section>
+</main>
+
+<script src="script.js"></script>
+<script src="games.js"></script>
+</body>
+</html>
